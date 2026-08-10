@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.DS_Store
+.env
+.env.*
+Videos/*.mp4
+Videos/*.avi
+Videos/*.mov
+tempCodeRunnerFile.py
+Videos/project.py
